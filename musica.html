@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Música - Planeta DVD</title>
+  <link rel="icon" href="imagens/planeta.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="pagina">
+
+  <header class="topo">
+    <a href="index.html" class="logo">
+      <img src="imagens/planeta.svg" alt="">
+      <div>
+        <p class="logo-nome">PLANETA <span>DVD</span></p>
+        <p class="logo-slogan">Seu universo de filmes e música!</p>
+      </div>
+    </a>
+    <span class="estrela e1">✦</span>
+    <span class="estrela e2">✦</span>
+    <span class="estrela e3">✦</span>
+    <span class="estrela e4">✦</span>
+  </header>
+
+  <div class="letreiro">
+    <p>★ Top 10 da Semana ★ Alugue CDs por R$ 1,50 a diária! ★ Rock, Sertanejo, Pop, Samba, Alternativo e Rap: os sucessos de 2003 e os clássicos de sempre! ★</p>
+  </div>
+
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="filmes.html">Filmes</a>
+    <a href="musica.html" class="ativo">Música</a>
+    <a href="planos.html">Planos</a>
+    <a href="contato.html">Contato</a>
+
+    <form class="busca">
+      <label for="busca">Buscar:</label>
+      <input type="text" id="busca" placeholder="Procurar título">
+      <button type="submit">OK</button>
+    </form>
+
+    <div class="contador">
+      Visitas:
+      <p>008431</p>
+    </div>
+  </nav>
+
+  <main>
+    <section class="janela">
+      <div class="janela-titulo">
+        <h2>Catálogo de CDs</h2>
+        <div class="botoes"><span>_</span> <span>□</span> <span class="fechar">×</span></div>
+      </div>
+      <div class="janela-corpo">
+        <div class="estante-abas">
+          <input type="radio" name="genero" id="aba-todos" checked>
+          <input type="radio" name="genero" id="aba-rock">
+          <input type="radio" name="genero" id="aba-sertanejo">
+          <input type="radio" name="genero" id="aba-pop">
+          <input type="radio" name="genero" id="aba-samba">
+          <input type="radio" name="genero" id="aba-alternativo">
+          <input type="radio" name="genero" id="aba-rap">
+
+          <div class="abas">
+            <label for="aba-todos">Todos</label>
+            <label for="aba-rock">Rock</label>
+            <label for="aba-sertanejo">Sertanejo</label>
+            <label for="aba-pop">Pop</label>
+            <label for="aba-samba">Samba & Pagode</label>
+            <label for="aba-alternativo">Alternativo</label>
+            <label for="aba-rap">Rap</label>
+          </div>
+
+          <p class="aviso-rolagem">▼ Role a prateleira para ver mais CDs ▼</p>
+
+          <div class="estante estante-todos" id="todos">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-charlie-brown-jr-acustico-mtv.jpg" alt="Capa de Acústico MTV de Charlie Brown Jr.">
+              <h3>Acústico MTV</h3>
+              <p>Charlie Brown Jr.</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-linkin-park-meteora.jpg" alt="Capa de Meteora de Linkin Park">
+              <h3>Meteora</h3>
+              <p>Linkin Park</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-evanescence-fallen.jpg" alt="Capa de Fallen de Evanescence">
+              <h3>Fallen</h3>
+              <p>Evanescence</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeze-di-camargo-luciano-zeze-di-camargo-luciano.jpg" alt="Capa de Zezé Di Camargo &amp; Luciano de Zezé Di Camargo &amp; Luciano">
+              <h3>Zezé Di Camargo &amp; Luciano</h3>
+              <p>Zezé Di Camargo &amp; Luciano</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-bruno-marrone-inevitavel.jpg" alt="Capa de Inevitável de Bruno &amp; Marrone">
+              <h3>Inevitável</h3>
+              <p>Bruno &amp; Marrone</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-leonardo-brincadeira-tem-hora.jpg" alt="Capa de Brincadeira Tem Hora de Leonardo">
+              <h3>Brincadeira Tem Hora</h3>
+              <p>Leonardo</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-tribalistas-tribalistas.jpg" alt="Capa de Tribalistas de Tribalistas">
+              <h3>Tribalistas</h3>
+              <p>Tribalistas</p>
+              <p class="info">Pop · 2002 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-maria-rita-maria-rita.jpg" alt="Capa de Maria Rita de Maria Rita">
+              <h3>Maria Rita</h3>
+              <p>Maria Rita</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-rouge-c-est-la-vie.jpg" alt="Capa de C'est La Vie de Rouge">
+              <h3>C'est La Vie</h3>
+              <p>Rouge</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeca-pagodinho-acustico-mtv.jpg" alt="Capa de Acústico MTV de Zeca Pagodinho">
+              <h3>Acústico MTV</h3>
+              <p>Zeca Pagodinho</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeca-pagodinho-deixa-a-vida-me-levar.jpg" alt="Capa de Deixa a Vida Me Levar de Zeca Pagodinho">
+              <h3>Deixa a Vida Me Levar</h3>
+              <p>Zeca Pagodinho</p>
+              <p class="info">Samba & Pagode · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jorge-aragao-ao-vivo-convida.jpg" alt="Capa de Ao Vivo Convida de Jorge Aragão">
+              <h3>Ao Vivo Convida</h3>
+              <p>Jorge Aragão</p>
+              <p class="info">Samba & Pagode · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-los-hermanos-ventura.jpg" alt="Capa de Ventura de Los Hermanos">
+              <h3>Ventura</h3>
+              <p>Los Hermanos</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-skank-cosmotron.jpg" alt="Capa de Cosmotron de Skank">
+              <h3>Cosmotron</h3>
+              <p>Skank</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jota-quest-mtv-ao-vivo.jpg" alt="Capa de MTV Ao Vivo de Jota Quest">
+              <h3>MTV Ao Vivo</h3>
+              <p>Jota Quest</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-pitty-admiravel-chip-novo.jpg" alt="Capa de Admirável Chip Novo de Pitty">
+              <h3>Admirável Chip Novo</h3>
+              <p>Pitty</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-metallica-st-anger.jpg" alt="Capa de St. Anger de Metallica">
+              <h3>St. Anger</h3>
+              <p>Metallica</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-white-stripes-elephant.jpg" alt="Capa de Elephant de The White Stripes">
+              <h3>Elephant</h3>
+              <p>The White Stripes</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-blink-182-blink-182.jpg" alt="Capa de Blink-182 de Blink-182">
+              <h3>Blink-182</h3>
+              <p>Blink-182</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-guns-n-roses-appetite-for-destruction.jpg" alt="Capa de Appetite for Destruction de Guns N' Roses">
+              <h3>Appetite for Destruction</h3>
+              <p>Guns N' Roses</p>
+              <p class="info">Rock · 1987 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-nirvana-nevermind.jpg" alt="Capa de Nevermind de Nirvana">
+              <h3>Nevermind</h3>
+              <p>Nirvana</p>
+              <p class="info">Rock · 1991 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-metallica-metallica.jpg" alt="Capa de Metallica de Metallica">
+              <h3>Metallica</h3>
+              <p>Metallica</p>
+              <p class="info">Rock · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-queen-a-night-at-the-opera.jpg" alt="Capa de A Night at the Opera de Queen">
+              <h3>A Night at the Opera</h3>
+              <p>Queen</p>
+              <p class="info">Rock · 1975 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-bon-jovi-slippery-when-wet.jpg" alt="Capa de Slippery When Wet de Bon Jovi">
+              <h3>Slippery When Wet</h3>
+              <p>Bon Jovi</p>
+              <p class="info">Rock · 1986 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-legiao-urbana-dois.jpg" alt="Capa de Dois de Legião Urbana">
+              <h3>Dois</h3>
+              <p>Legião Urbana</p>
+              <p class="info">Rock · 1986 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-beatles-abbey-road.jpg" alt="Capa de Abbey Road de The Beatles">
+              <h3>Abbey Road</h3>
+              <p>The Beatles</p>
+              <p class="info">Rock · 1969 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-red-hot-chili-peppers-blood-sugar-sex-magik.jpg" alt="Capa de Blood Sugar Sex Magik de Red Hot Chili Peppers">
+              <h3>Blood Sugar Sex Magik</h3>
+              <p>Red Hot Chili Peppers</p>
+              <p class="info">Rock · 1991 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-aerosmith-get-a-grip.jpg" alt="Capa de Get a Grip de Aerosmith">
+              <h3>Get a Grip</h3>
+              <p>Aerosmith</p>
+              <p class="info">Rock · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-titas-cabeca-dinossauro.jpg" alt="Capa de Cabeça Dinossauro de Titãs">
+              <h3>Cabeça Dinossauro</h3>
+              <p>Titãs</p>
+              <p class="info">Rock · 1986 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-rick-renner-10-anos-de-sucesso-acustico.jpg" alt="Capa de 10 Anos de Sucesso: Acústico de Rick &amp; Renner">
+              <h3>10 Anos de Sucesso: Acústico</h3>
+              <p>Rick &amp; Renner</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>20 Anos de Carreira: Ao Vivo</h3>
+              <p>Daniel</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-chitaozinho-xororo-festa-do-interior.jpg" alt="Capa de Festa do Interior de Chitãozinho &amp; Xororó">
+              <h3>Festa do Interior</h3>
+              <p>Chitãozinho &amp; Xororó</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-edson-hudson-acustico-ao-vivo.jpg" alt="Capa de Acústico Ao Vivo de Edson &amp; Hudson">
+              <h3>Acústico Ao Vivo</h3>
+              <p>Edson &amp; Hudson</p>
+              <p class="info">Sertanejo · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-gian-giovani-gian-giovani.jpg" alt="Capa de Gian &amp; Giovani de Gian &amp; Giovani">
+              <h3>Gian &amp; Giovani</h3>
+              <p>Gian &amp; Giovani</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-milionario-jose-rico-o-dono-do-mundo.jpg" alt="Capa de O Dono do Mundo de Milionário &amp; José Rico">
+              <h3>O Dono do Mundo</h3>
+              <p>Milionário &amp; José Rico</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-bruno-marrone-acustico.jpg" alt="Capa de Acústico de Bruno &amp; Marrone">
+              <h3>Acústico</h3>
+              <p>Bruno &amp; Marrone</p>
+              <p class="info">Sertanejo · 2001</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeze-di-camargo-luciano-zeze-di-camargo-luciano-1991.jpg" alt="Capa de Zezé Di Camargo &amp; Luciano de Zezé Di Camargo &amp; Luciano">
+              <h3>Zezé Di Camargo &amp; Luciano</h3>
+              <p>Zezé Di Camargo &amp; Luciano</p>
+              <p class="info">Sertanejo · 1991</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-leandro-leonardo-leandro-leonardo.jpg" alt="Capa de Leandro &amp; Leonardo de Leandro &amp; Leonardo">
+              <h3>Leandro &amp; Leonardo</h3>
+              <p>Leandro &amp; Leonardo</p>
+              <p class="info">Sertanejo · 1990</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-chitaozinho-xororo-cowboy-do-asfalto.jpg" alt="Capa de Cowboy do Asfalto de Chitãozinho &amp; Xororó">
+              <h3>Cowboy do Asfalto</h3>
+              <p>Chitãozinho &amp; Xororó</p>
+              <p class="info">Sertanejo · 1994</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-joao-paulo-daniel-joao-paulo-daniel.jpg" alt="Capa de João Paulo &amp; Daniel de João Paulo &amp; Daniel">
+              <h3>João Paulo &amp; Daniel</h3>
+              <p>João Paulo &amp; Daniel</p>
+              <p class="info">Sertanejo · 1997</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-roberta-miranda-roberta-miranda.jpg" alt="Capa de Roberta Miranda de Roberta Miranda">
+              <h3>Roberta Miranda</h3>
+              <p>Roberta Miranda</p>
+              <p class="info">Sertanejo · 1986</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-milionario-jose-rico-estrada-da-vida.jpg" alt="Capa de Estrada da Vida de Milionário &amp; José Rico">
+              <h3>Estrada da Vida</h3>
+              <p>Milionário &amp; José Rico</p>
+              <p class="info">Sertanejo · 1977</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>Gian &amp; Giovani</h3>
+              <p>Gian &amp; Giovani</p>
+              <p class="info">Sertanejo · 1998</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>De São Paulo a Belém</h3>
+              <p>Rio Negro &amp; Solimões</p>
+              <p class="info">Sertanejo · 1998</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>O Melhor de Sérgio Reis</h3>
+              <p>Sérgio Reis</p>
+              <p class="info">Sertanejo</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-br-oz-br-oz.jpg" alt="Capa de Br'oz de Br'oz">
+              <h3>Br'oz</h3>
+              <p>Br'oz</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-luka-porta-aberta.jpg" alt="Capa de Porta Aberta de Luka">
+              <h3>Porta Aberta</h3>
+              <p>Luka</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-sandy-junior-identidade.jpg" alt="Capa de Identidade de Sandy &amp; Junior">
+              <h3>Identidade</h3>
+              <p>Sandy &amp; Junior</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-beyonce-dangerously-in-love.jpg" alt="Capa de Dangerously in Love de Beyoncé">
+              <h3>Dangerously in Love</h3>
+              <p>Beyoncé</p>
+              <p class="info">Pop · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-avril-lavigne-let-go.jpg" alt="Capa de Let Go de Avril Lavigne">
+              <h3>Let Go</h3>
+              <p>Avril Lavigne</p>
+              <p class="info">Pop · 2002 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-britney-spears-in-the-zone.jpg" alt="Capa de In the Zone de Britney Spears">
+              <h3>In the Zone</h3>
+              <p>Britney Spears</p>
+              <p class="info">Pop · 2003 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-madonna-american-life.jpg" alt="Capa de American Life de Madonna">
+              <h3>American Life</h3>
+              <p>Madonna</p>
+              <p class="info">Pop · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-michael-jackson-thriller.jpg" alt="Capa de Thriller de Michael Jackson">
+              <h3>Thriller</h3>
+              <p>Michael Jackson</p>
+              <p class="info">Pop · 1982 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-madonna-like-a-virgin.jpg" alt="Capa de Like a Virgin de Madonna">
+              <h3>Like a Virgin</h3>
+              <p>Madonna</p>
+              <p class="info">Pop · 1984 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-britney-spears-baby-one-more-time.jpg" alt="Capa de ...Baby One More Time de Britney Spears">
+              <h3>...Baby One More Time</h3>
+              <p>Britney Spears</p>
+              <p class="info">Pop · 1999 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-spice-girls-spice.jpg" alt="Capa de Spice de Spice Girls">
+              <h3>Spice</h3>
+              <p>Spice Girls</p>
+              <p class="info">Pop · 1996 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-backstreet-boys-millennium.jpg" alt="Capa de Millennium de Backstreet Boys">
+              <h3>Millennium</h3>
+              <p>Backstreet Boys</p>
+              <p class="info">Pop · 1999 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-celine-dion-falling-into-you.jpg" alt="Capa de Falling into You de Celine Dion">
+              <h3>Falling into You</h3>
+              <p>Celine Dion</p>
+              <p class="info">Pop · 1996 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-roxette-joyride.jpg" alt="Capa de Joyride de Roxette">
+              <h3>Joyride</h3>
+              <p>Roxette</p>
+              <p class="info">Pop · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-marisa-monte-verde-anil-amarelo-cor-de-rosa-e-carvao.jpg" alt="Capa de Verde, Anil, Amarelo, Cor-de-Rosa e Carvão de Marisa Monte">
+              <h3>Verde, Anil, Amarelo, Cor-de-Rosa e Carvão</h3>
+              <p>Marisa Monte</p>
+              <p class="info">Pop · 1994 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-elis-regina-falso-brilhante.jpg" alt="Capa de Falso Brilhante de Elis Regina">
+              <h3>Falso Brilhante</h3>
+              <p>Elis Regina</p>
+              <p class="info">Pop · 1976 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jorge-aragao-da-noite-pro-dia.jpg" alt="Capa de Da Noite pro Dia de Jorge Aragão">
+              <h3>Da Noite pro Dia</h3>
+              <p>Jorge Aragão</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-alcione-ao-vivo.jpg" alt="Capa de Ao Vivo de Alcione">
+              <h3>Ao Vivo</h3>
+              <p>Alcione</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-martinho-da-vila-voz-e-coracao.jpg" alt="Capa de Voz e Coração de Martinho da Vila">
+              <h3>Voz e Coração</h3>
+              <p>Martinho da Vila</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-teresa-cristina-grupo-semente-a-musica-de-paulinho-da-viola.jpg" alt="Capa de A Música de Paulinho da Viola de Teresa Cristina &amp; Grupo Semente">
+              <h3>A Música de Paulinho da Viola</h3>
+              <p>Teresa Cristina &amp; Grupo Semente</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-fundo-de-quintal-festa-pra-comunidade.jpg" alt="Capa de Festa Pra Comunidade de Fundo de Quintal">
+              <h3>Festa Pra Comunidade</h3>
+              <p>Fundo de Quintal</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-leandro-braga-primeira-dama-a-musica-de-dona-ivone-lara.jpg" alt="Capa de Primeira Dama: A Música de Dona Ivone Lara de Leandro Braga">
+              <h3>Primeira Dama: A Música de Dona Ivone Lara</h3>
+              <p>Leandro Braga</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jair-rodrigues-interprete.jpg" alt="Capa de Intérprete de Jair Rodrigues">
+              <h3>Intérprete</h3>
+              <p>Jair Rodrigues</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-raca-negra-raca-negra.jpg" alt="Capa de Raça Negra de Raça Negra">
+              <h3>Raça Negra</h3>
+              <p>Raça Negra</p>
+              <p class="info">Samba & Pagode · 1991</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-so-pra-contrariar-so-pra-contrariar.jpg" alt="Capa de Só Pra Contrariar de Só Pra Contrariar">
+              <h3>Só Pra Contrariar</h3>
+              <p>Só Pra Contrariar</p>
+              <p class="info">Samba & Pagode · 1993</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-exaltasamba-luz-do-desejo.jpg" alt="Capa de Luz do Desejo de Exaltasamba">
+              <h3>Luz do Desejo</h3>
+              <p>Exaltasamba</p>
+              <p class="info">Samba & Pagode · 1996</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>Canta o Samba da Bahia</h3>
+              <p>Beth Carvalho</p>
+              <p class="info">Samba & Pagode · 1972</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-fundo-de-quintal-seja-sambista-tambem.jpg" alt="Capa de Seja Sambista Também de Fundo de Quintal">
+              <h3>Seja Sambista Também</h3>
+              <p>Fundo de Quintal</p>
+              <p class="info">Samba & Pagode · 1984</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jorge-aragao-coisa-de-pele.jpg" alt="Capa de Coisa de Pele de Jorge Aragão">
+              <h3>Coisa de Pele</h3>
+              <p>Jorge Aragão</p>
+              <p class="info">Samba & Pagode · 1986</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-martinho-da-vila-canta-canta-minha-gente.jpg" alt="Capa de Canta, Canta, Minha Gente de Martinho da Vila">
+              <h3>Canta, Canta, Minha Gente</h3>
+              <p>Martinho da Vila</p>
+              <p class="info">Samba & Pagode · 1974</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-art-popular-samba-pop-brasil.jpg" alt="Capa de Samba Pop Brasil de Art Popular">
+              <h3>Samba Pop Brasil</h3>
+              <p>Art Popular</p>
+              <p class="info">Samba & Pagode · 1996</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-molejo-nao-quero-saber-de-tititi.jpg" alt="Capa de Não Quero Saber de Tititi de Molejo">
+              <h3>Não Quero Saber de Tititi</h3>
+              <p>Molejo</p>
+              <p class="info">Samba & Pagode · 1995</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-deftones-minerva.jpg" alt="Capa de Deftones de Deftones">
+              <h3>Minerva</h3>
+              <p>Deftones</p>
+              <p class="info">Alternativo · Deftones · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-deftones-change-in-the-house-of-flies.jpg" alt="Capa de White Pony de Deftones">
+              <h3>Change (In the House of Flies)</h3>
+              <p>Deftones</p>
+              <p class="info">Alternativo · White Pony · 2000 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-my-bloody-valentine-only-shallow.jpg" alt="Capa de Loveless de My Bloody Valentine">
+              <h3>Only Shallow</h3>
+              <p>My Bloody Valentine</p>
+              <p class="info">Alternativo · Loveless · 1991 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-slowdive-when-the-sun-hits.jpg" alt="Capa de Souvlaki de Slowdive">
+              <h3>When the Sun Hits</h3>
+              <p>Slowdive</p>
+              <p class="info">Alternativo · Souvlaki · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-ride-vapour-trail.jpg" alt="Capa de Nowhere de Ride">
+              <h3>Vapour Trail</h3>
+              <p>Ride</p>
+              <p class="info">Alternativo · Nowhere · 1990 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-hum-stars.jpg" alt="Capa de You'd Prefer an Astronaut de Hum">
+              <h3>Stars</h3>
+              <p>Hum</p>
+              <p class="info">Alternativo · You'd Prefer an Astronaut · 1995 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-failure-stuck-on-you.jpg" alt="Capa de Comfort de Failure">
+              <h3>Stuck on You</h3>
+              <p>Failure</p>
+              <p class="info">Alternativo · Comfort · 1992 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-catherine-wheel-black-metallic.jpg" alt="Capa de Ferment de Catherine Wheel">
+              <h3>Black Metallic</h3>
+              <p>Catherine Wheel</p>
+              <p class="info">Alternativo · Ferment · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-smashing-pumpkins-mayonaise.jpg" alt="Capa de Siamese Dream de The Smashing Pumpkins">
+              <h3>Mayonaise</h3>
+              <p>The Smashing Pumpkins</p>
+              <p class="info">Alternativo · Siamese Dream · 1993 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-slowdive-alison.jpg" alt="Capa de Souvlaki de Slowdive">
+              <h3>Alison</h3>
+              <p>Slowdive</p>
+              <p class="info">Alternativo · Souvlaki · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-chapterhouse-whirlpool.jpg" alt="Capa de Whirlpool de Chapterhouse">
+              <h3>Whirlpool</h3>
+              <p>Chapterhouse</p>
+              <p class="info">Alternativo · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-lush-spooky.jpg" alt="Capa de Spooky de Lush">
+              <h3>Spooky</h3>
+              <p>Lush</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-swervedriver-mezcal-head.jpg" alt="Capa de Mezcal Head de Swervedriver">
+              <h3>Mezcal Head</h3>
+              <p>Swervedriver</p>
+              <p class="info">Alternativo · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-boo-radleys-everything-s-alright-forever.jpg" alt="Capa de Everything's Alright Forever de The Boo Radleys">
+              <h3>Everything's Alright Forever</h3>
+              <p>The Boo Radleys</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-pale-saints-in-ribbons.jpg" alt="Capa de In Ribbons de Pale Saints">
+              <h3>In Ribbons</h3>
+              <p>Pale Saints</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-curve-doppelganger.jpg" alt="Capa de Doppelgänger de Curve">
+              <h3>Doppelgänger</h3>
+              <p>Curve</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-sabotage-rap-e-compromisso.jpg" alt="Capa de Rap é Compromisso! de Sabotage">
+              <h3>Rap é Compromisso!</h3>
+              <p>Sabotage</p>
+              <p class="info">Rap · 2000 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-racionais-mc-s-sobrevivendo-no-inferno.jpg" alt="Capa de Sobrevivendo no Inferno de Racionais MC's">
+              <h3>Sobrevivendo no Inferno</h3>
+              <p>Racionais MC's</p>
+              <p class="info">Rap · 1997 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-eminem-the-marshall-mathers-lp.jpg" alt="Capa de The Marshall Mathers LP de Eminem">
+              <h3>The Marshall Mathers LP</h3>
+              <p>Eminem</p>
+              <p class="info">Rap · 2000 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-2pac-all-eyez-on-me.jpg" alt="Capa de All Eyez on Me de 2Pac">
+              <h3>All Eyez on Me</h3>
+              <p>2Pac</p>
+              <p class="info">Rap · 1996 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-notorious-b-i-g-ready-to-die.jpg" alt="Capa de Ready to Die de The Notorious B.I.G.">
+              <h3>Ready to Die</h3>
+              <p>The Notorious B.I.G.</p>
+              <p class="info">Rap · 1994 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>2001</h3>
+              <p>Dr. Dre</p>
+              <p class="info">Rap · 1999 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-nas-illmatic.jpg" alt="Capa de Illmatic de Nas">
+              <h3>Illmatic</h3>
+              <p>Nas</p>
+              <p class="info">Rap · 1994 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-outkast-stankonia.jpg" alt="Capa de Stankonia de OutKast">
+              <h3>Stankonia</h3>
+              <p>OutKast</p>
+              <p class="info">Rap · 2000 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-marcelo-d2-a-procura-da-batida-perfeita.jpg" alt="Capa de À Procura da Batida Perfeita de Marcelo D2">
+              <h3>À Procura da Batida Perfeita</h3>
+              <p>Marcelo D2</p>
+              <p class="info">Rap · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+          </div>
+          <div class="estante" id="rock">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-charlie-brown-jr-acustico-mtv.jpg" alt="Capa de Acústico MTV de Charlie Brown Jr.">
+              <h3>Acústico MTV</h3>
+              <p>Charlie Brown Jr.</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-linkin-park-meteora.jpg" alt="Capa de Meteora de Linkin Park">
+              <h3>Meteora</h3>
+              <p>Linkin Park</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-evanescence-fallen.jpg" alt="Capa de Fallen de Evanescence">
+              <h3>Fallen</h3>
+              <p>Evanescence</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-los-hermanos-ventura.jpg" alt="Capa de Ventura de Los Hermanos">
+              <h3>Ventura</h3>
+              <p>Los Hermanos</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-skank-cosmotron.jpg" alt="Capa de Cosmotron de Skank">
+              <h3>Cosmotron</h3>
+              <p>Skank</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jota-quest-mtv-ao-vivo.jpg" alt="Capa de MTV Ao Vivo de Jota Quest">
+              <h3>MTV Ao Vivo</h3>
+              <p>Jota Quest</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-pitty-admiravel-chip-novo.jpg" alt="Capa de Admirável Chip Novo de Pitty">
+              <h3>Admirável Chip Novo</h3>
+              <p>Pitty</p>
+              <p class="info">Rock · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-metallica-st-anger.jpg" alt="Capa de St. Anger de Metallica">
+              <h3>St. Anger</h3>
+              <p>Metallica</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-white-stripes-elephant.jpg" alt="Capa de Elephant de The White Stripes">
+              <h3>Elephant</h3>
+              <p>The White Stripes</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-blink-182-blink-182.jpg" alt="Capa de Blink-182 de Blink-182">
+              <h3>Blink-182</h3>
+              <p>Blink-182</p>
+              <p class="info">Rock · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-guns-n-roses-appetite-for-destruction.jpg" alt="Capa de Appetite for Destruction de Guns N' Roses">
+              <h3>Appetite for Destruction</h3>
+              <p>Guns N' Roses</p>
+              <p class="info">Rock · 1987 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-nirvana-nevermind.jpg" alt="Capa de Nevermind de Nirvana">
+              <h3>Nevermind</h3>
+              <p>Nirvana</p>
+              <p class="info">Rock · 1991 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-metallica-metallica.jpg" alt="Capa de Metallica de Metallica">
+              <h3>Metallica</h3>
+              <p>Metallica</p>
+              <p class="info">Rock · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-queen-a-night-at-the-opera.jpg" alt="Capa de A Night at the Opera de Queen">
+              <h3>A Night at the Opera</h3>
+              <p>Queen</p>
+              <p class="info">Rock · 1975 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-bon-jovi-slippery-when-wet.jpg" alt="Capa de Slippery When Wet de Bon Jovi">
+              <h3>Slippery When Wet</h3>
+              <p>Bon Jovi</p>
+              <p class="info">Rock · 1986 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-legiao-urbana-dois.jpg" alt="Capa de Dois de Legião Urbana">
+              <h3>Dois</h3>
+              <p>Legião Urbana</p>
+              <p class="info">Rock · 1986 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-beatles-abbey-road.jpg" alt="Capa de Abbey Road de The Beatles">
+              <h3>Abbey Road</h3>
+              <p>The Beatles</p>
+              <p class="info">Rock · 1969 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-red-hot-chili-peppers-blood-sugar-sex-magik.jpg" alt="Capa de Blood Sugar Sex Magik de Red Hot Chili Peppers">
+              <h3>Blood Sugar Sex Magik</h3>
+              <p>Red Hot Chili Peppers</p>
+              <p class="info">Rock · 1991 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-aerosmith-get-a-grip.jpg" alt="Capa de Get a Grip de Aerosmith">
+              <h3>Get a Grip</h3>
+              <p>Aerosmith</p>
+              <p class="info">Rock · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-titas-cabeca-dinossauro.jpg" alt="Capa de Cabeça Dinossauro de Titãs">
+              <h3>Cabeça Dinossauro</h3>
+              <p>Titãs</p>
+              <p class="info">Rock · 1986 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="sertanejo">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeze-di-camargo-luciano-zeze-di-camargo-luciano.jpg" alt="Capa de Zezé Di Camargo &amp; Luciano de Zezé Di Camargo &amp; Luciano">
+              <h3>Zezé Di Camargo &amp; Luciano</h3>
+              <p>Zezé Di Camargo &amp; Luciano</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-bruno-marrone-inevitavel.jpg" alt="Capa de Inevitável de Bruno &amp; Marrone">
+              <h3>Inevitável</h3>
+              <p>Bruno &amp; Marrone</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-leonardo-brincadeira-tem-hora.jpg" alt="Capa de Brincadeira Tem Hora de Leonardo">
+              <h3>Brincadeira Tem Hora</h3>
+              <p>Leonardo</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-rick-renner-10-anos-de-sucesso-acustico.jpg" alt="Capa de 10 Anos de Sucesso: Acústico de Rick &amp; Renner">
+              <h3>10 Anos de Sucesso: Acústico</h3>
+              <p>Rick &amp; Renner</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>20 Anos de Carreira: Ao Vivo</h3>
+              <p>Daniel</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-chitaozinho-xororo-festa-do-interior.jpg" alt="Capa de Festa do Interior de Chitãozinho &amp; Xororó">
+              <h3>Festa do Interior</h3>
+              <p>Chitãozinho &amp; Xororó</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-edson-hudson-acustico-ao-vivo.jpg" alt="Capa de Acústico Ao Vivo de Edson &amp; Hudson">
+              <h3>Acústico Ao Vivo</h3>
+              <p>Edson &amp; Hudson</p>
+              <p class="info">Sertanejo · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-gian-giovani-gian-giovani.jpg" alt="Capa de Gian &amp; Giovani de Gian &amp; Giovani">
+              <h3>Gian &amp; Giovani</h3>
+              <p>Gian &amp; Giovani</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-milionario-jose-rico-o-dono-do-mundo.jpg" alt="Capa de O Dono do Mundo de Milionário &amp; José Rico">
+              <h3>O Dono do Mundo</h3>
+              <p>Milionário &amp; José Rico</p>
+              <p class="info">Sertanejo · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-bruno-marrone-acustico.jpg" alt="Capa de Acústico de Bruno &amp; Marrone">
+              <h3>Acústico</h3>
+              <p>Bruno &amp; Marrone</p>
+              <p class="info">Sertanejo · 2001</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeze-di-camargo-luciano-zeze-di-camargo-luciano-1991.jpg" alt="Capa de Zezé Di Camargo &amp; Luciano de Zezé Di Camargo &amp; Luciano">
+              <h3>Zezé Di Camargo &amp; Luciano</h3>
+              <p>Zezé Di Camargo &amp; Luciano</p>
+              <p class="info">Sertanejo · 1991</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-leandro-leonardo-leandro-leonardo.jpg" alt="Capa de Leandro &amp; Leonardo de Leandro &amp; Leonardo">
+              <h3>Leandro &amp; Leonardo</h3>
+              <p>Leandro &amp; Leonardo</p>
+              <p class="info">Sertanejo · 1990</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-chitaozinho-xororo-cowboy-do-asfalto.jpg" alt="Capa de Cowboy do Asfalto de Chitãozinho &amp; Xororó">
+              <h3>Cowboy do Asfalto</h3>
+              <p>Chitãozinho &amp; Xororó</p>
+              <p class="info">Sertanejo · 1994</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-joao-paulo-daniel-joao-paulo-daniel.jpg" alt="Capa de João Paulo &amp; Daniel de João Paulo &amp; Daniel">
+              <h3>João Paulo &amp; Daniel</h3>
+              <p>João Paulo &amp; Daniel</p>
+              <p class="info">Sertanejo · 1997</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-roberta-miranda-roberta-miranda.jpg" alt="Capa de Roberta Miranda de Roberta Miranda">
+              <h3>Roberta Miranda</h3>
+              <p>Roberta Miranda</p>
+              <p class="info">Sertanejo · 1986</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-milionario-jose-rico-estrada-da-vida.jpg" alt="Capa de Estrada da Vida de Milionário &amp; José Rico">
+              <h3>Estrada da Vida</h3>
+              <p>Milionário &amp; José Rico</p>
+              <p class="info">Sertanejo · 1977</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>Gian &amp; Giovani</h3>
+              <p>Gian &amp; Giovani</p>
+              <p class="info">Sertanejo · 1998</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>De São Paulo a Belém</h3>
+              <p>Rio Negro &amp; Solimões</p>
+              <p class="info">Sertanejo · 1998</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>O Melhor de Sérgio Reis</h3>
+              <p>Sérgio Reis</p>
+              <p class="info">Sertanejo</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="pop">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-tribalistas-tribalistas.jpg" alt="Capa de Tribalistas de Tribalistas">
+              <h3>Tribalistas</h3>
+              <p>Tribalistas</p>
+              <p class="info">Pop · 2002 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-maria-rita-maria-rita.jpg" alt="Capa de Maria Rita de Maria Rita">
+              <h3>Maria Rita</h3>
+              <p>Maria Rita</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-rouge-c-est-la-vie.jpg" alt="Capa de C'est La Vie de Rouge">
+              <h3>C'est La Vie</h3>
+              <p>Rouge</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-br-oz-br-oz.jpg" alt="Capa de Br'oz de Br'oz">
+              <h3>Br'oz</h3>
+              <p>Br'oz</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-luka-porta-aberta.jpg" alt="Capa de Porta Aberta de Luka">
+              <h3>Porta Aberta</h3>
+              <p>Luka</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-sandy-junior-identidade.jpg" alt="Capa de Identidade de Sandy &amp; Junior">
+              <h3>Identidade</h3>
+              <p>Sandy &amp; Junior</p>
+              <p class="info">Pop · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-beyonce-dangerously-in-love.jpg" alt="Capa de Dangerously in Love de Beyoncé">
+              <h3>Dangerously in Love</h3>
+              <p>Beyoncé</p>
+              <p class="info">Pop · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-avril-lavigne-let-go.jpg" alt="Capa de Let Go de Avril Lavigne">
+              <h3>Let Go</h3>
+              <p>Avril Lavigne</p>
+              <p class="info">Pop · 2002 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-britney-spears-in-the-zone.jpg" alt="Capa de In the Zone de Britney Spears">
+              <h3>In the Zone</h3>
+              <p>Britney Spears</p>
+              <p class="info">Pop · 2003 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-madonna-american-life.jpg" alt="Capa de American Life de Madonna">
+              <h3>American Life</h3>
+              <p>Madonna</p>
+              <p class="info">Pop · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-michael-jackson-thriller.jpg" alt="Capa de Thriller de Michael Jackson">
+              <h3>Thriller</h3>
+              <p>Michael Jackson</p>
+              <p class="info">Pop · 1982 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-madonna-like-a-virgin.jpg" alt="Capa de Like a Virgin de Madonna">
+              <h3>Like a Virgin</h3>
+              <p>Madonna</p>
+              <p class="info">Pop · 1984 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-britney-spears-baby-one-more-time.jpg" alt="Capa de ...Baby One More Time de Britney Spears">
+              <h3>...Baby One More Time</h3>
+              <p>Britney Spears</p>
+              <p class="info">Pop · 1999 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-spice-girls-spice.jpg" alt="Capa de Spice de Spice Girls">
+              <h3>Spice</h3>
+              <p>Spice Girls</p>
+              <p class="info">Pop · 1996 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-backstreet-boys-millennium.jpg" alt="Capa de Millennium de Backstreet Boys">
+              <h3>Millennium</h3>
+              <p>Backstreet Boys</p>
+              <p class="info">Pop · 1999 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-celine-dion-falling-into-you.jpg" alt="Capa de Falling into You de Celine Dion">
+              <h3>Falling into You</h3>
+              <p>Celine Dion</p>
+              <p class="info">Pop · 1996 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-roxette-joyride.jpg" alt="Capa de Joyride de Roxette">
+              <h3>Joyride</h3>
+              <p>Roxette</p>
+              <p class="info">Pop · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-marisa-monte-verde-anil-amarelo-cor-de-rosa-e-carvao.jpg" alt="Capa de Verde, Anil, Amarelo, Cor-de-Rosa e Carvão de Marisa Monte">
+              <h3>Verde, Anil, Amarelo, Cor-de-Rosa e Carvão</h3>
+              <p>Marisa Monte</p>
+              <p class="info">Pop · 1994 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-elis-regina-falso-brilhante.jpg" alt="Capa de Falso Brilhante de Elis Regina">
+              <h3>Falso Brilhante</h3>
+              <p>Elis Regina</p>
+              <p class="info">Pop · 1976 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="samba">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeca-pagodinho-acustico-mtv.jpg" alt="Capa de Acústico MTV de Zeca Pagodinho">
+              <h3>Acústico MTV</h3>
+              <p>Zeca Pagodinho</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-zeca-pagodinho-deixa-a-vida-me-levar.jpg" alt="Capa de Deixa a Vida Me Levar de Zeca Pagodinho">
+              <h3>Deixa a Vida Me Levar</h3>
+              <p>Zeca Pagodinho</p>
+              <p class="info">Samba & Pagode · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jorge-aragao-ao-vivo-convida.jpg" alt="Capa de Ao Vivo Convida de Jorge Aragão">
+              <h3>Ao Vivo Convida</h3>
+              <p>Jorge Aragão</p>
+              <p class="info">Samba & Pagode · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jorge-aragao-da-noite-pro-dia.jpg" alt="Capa de Da Noite pro Dia de Jorge Aragão">
+              <h3>Da Noite pro Dia</h3>
+              <p>Jorge Aragão</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-alcione-ao-vivo.jpg" alt="Capa de Ao Vivo de Alcione">
+              <h3>Ao Vivo</h3>
+              <p>Alcione</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-martinho-da-vila-voz-e-coracao.jpg" alt="Capa de Voz e Coração de Martinho da Vila">
+              <h3>Voz e Coração</h3>
+              <p>Martinho da Vila</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-teresa-cristina-grupo-semente-a-musica-de-paulinho-da-viola.jpg" alt="Capa de A Música de Paulinho da Viola de Teresa Cristina &amp; Grupo Semente">
+              <h3>A Música de Paulinho da Viola</h3>
+              <p>Teresa Cristina &amp; Grupo Semente</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-fundo-de-quintal-festa-pra-comunidade.jpg" alt="Capa de Festa Pra Comunidade de Fundo de Quintal">
+              <h3>Festa Pra Comunidade</h3>
+              <p>Fundo de Quintal</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-leandro-braga-primeira-dama-a-musica-de-dona-ivone-lara.jpg" alt="Capa de Primeira Dama: A Música de Dona Ivone Lara de Leandro Braga">
+              <h3>Primeira Dama: A Música de Dona Ivone Lara</h3>
+              <p>Leandro Braga</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jair-rodrigues-interprete.jpg" alt="Capa de Intérprete de Jair Rodrigues">
+              <h3>Intérprete</h3>
+              <p>Jair Rodrigues</p>
+              <p class="info">Samba & Pagode · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-raca-negra-raca-negra.jpg" alt="Capa de Raça Negra de Raça Negra">
+              <h3>Raça Negra</h3>
+              <p>Raça Negra</p>
+              <p class="info">Samba & Pagode · 1991</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-so-pra-contrariar-so-pra-contrariar.jpg" alt="Capa de Só Pra Contrariar de Só Pra Contrariar">
+              <h3>Só Pra Contrariar</h3>
+              <p>Só Pra Contrariar</p>
+              <p class="info">Samba & Pagode · 1993</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-exaltasamba-luz-do-desejo.jpg" alt="Capa de Luz do Desejo de Exaltasamba">
+              <h3>Luz do Desejo</h3>
+              <p>Exaltasamba</p>
+              <p class="info">Samba & Pagode · 1996</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>Canta o Samba da Bahia</h3>
+              <p>Beth Carvalho</p>
+              <p class="info">Samba & Pagode · 1972</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-fundo-de-quintal-seja-sambista-tambem.jpg" alt="Capa de Seja Sambista Também de Fundo de Quintal">
+              <h3>Seja Sambista Também</h3>
+              <p>Fundo de Quintal</p>
+              <p class="info">Samba & Pagode · 1984</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-jorge-aragao-coisa-de-pele.jpg" alt="Capa de Coisa de Pele de Jorge Aragão">
+              <h3>Coisa de Pele</h3>
+              <p>Jorge Aragão</p>
+              <p class="info">Samba & Pagode · 1986</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-martinho-da-vila-canta-canta-minha-gente.jpg" alt="Capa de Canta, Canta, Minha Gente de Martinho da Vila">
+              <h3>Canta, Canta, Minha Gente</h3>
+              <p>Martinho da Vila</p>
+              <p class="info">Samba & Pagode · 1974</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-art-popular-samba-pop-brasil.jpg" alt="Capa de Samba Pop Brasil de Art Popular">
+              <h3>Samba Pop Brasil</h3>
+              <p>Art Popular</p>
+              <p class="info">Samba & Pagode · 1996</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-molejo-nao-quero-saber-de-tititi.jpg" alt="Capa de Não Quero Saber de Tititi de Molejo">
+              <h3>Não Quero Saber de Tititi</h3>
+              <p>Molejo</p>
+              <p class="info">Samba & Pagode · 1995</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="alternativo">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-deftones-minerva.jpg" alt="Capa de Deftones de Deftones">
+              <h3>Minerva</h3>
+              <p>Deftones</p>
+              <p class="info">Alternativo · Deftones · 2003 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-deftones-change-in-the-house-of-flies.jpg" alt="Capa de White Pony de Deftones">
+              <h3>Change (In the House of Flies)</h3>
+              <p>Deftones</p>
+              <p class="info">Alternativo · White Pony · 2000 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-my-bloody-valentine-only-shallow.jpg" alt="Capa de Loveless de My Bloody Valentine">
+              <h3>Only Shallow</h3>
+              <p>My Bloody Valentine</p>
+              <p class="info">Alternativo · Loveless · 1991 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-slowdive-when-the-sun-hits.jpg" alt="Capa de Souvlaki de Slowdive">
+              <h3>When the Sun Hits</h3>
+              <p>Slowdive</p>
+              <p class="info">Alternativo · Souvlaki · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-ride-vapour-trail.jpg" alt="Capa de Nowhere de Ride">
+              <h3>Vapour Trail</h3>
+              <p>Ride</p>
+              <p class="info">Alternativo · Nowhere · 1990 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-hum-stars.jpg" alt="Capa de You'd Prefer an Astronaut de Hum">
+              <h3>Stars</h3>
+              <p>Hum</p>
+              <p class="info">Alternativo · You'd Prefer an Astronaut · 1995 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-failure-stuck-on-you.jpg" alt="Capa de Comfort de Failure">
+              <h3>Stuck on You</h3>
+              <p>Failure</p>
+              <p class="info">Alternativo · Comfort · 1992 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-catherine-wheel-black-metallic.jpg" alt="Capa de Ferment de Catherine Wheel">
+              <h3>Black Metallic</h3>
+              <p>Catherine Wheel</p>
+              <p class="info">Alternativo · Ferment · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-smashing-pumpkins-mayonaise.jpg" alt="Capa de Siamese Dream de The Smashing Pumpkins">
+              <h3>Mayonaise</h3>
+              <p>The Smashing Pumpkins</p>
+              <p class="info">Alternativo · Siamese Dream · 1993 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-slowdive-alison.jpg" alt="Capa de Souvlaki de Slowdive">
+              <h3>Alison</h3>
+              <p>Slowdive</p>
+              <p class="info">Alternativo · Souvlaki · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-chapterhouse-whirlpool.jpg" alt="Capa de Whirlpool de Chapterhouse">
+              <h3>Whirlpool</h3>
+              <p>Chapterhouse</p>
+              <p class="info">Alternativo · 1991 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-lush-spooky.jpg" alt="Capa de Spooky de Lush">
+              <h3>Spooky</h3>
+              <p>Lush</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-swervedriver-mezcal-head.jpg" alt="Capa de Mezcal Head de Swervedriver">
+              <h3>Mezcal Head</h3>
+              <p>Swervedriver</p>
+              <p class="info">Alternativo · 1993 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-boo-radleys-everything-s-alright-forever.jpg" alt="Capa de Everything's Alright Forever de The Boo Radleys">
+              <h3>Everything's Alright Forever</h3>
+              <p>The Boo Radleys</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-pale-saints-in-ribbons.jpg" alt="Capa de In Ribbons de Pale Saints">
+              <h3>In Ribbons</h3>
+              <p>Pale Saints</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-curve-doppelganger.jpg" alt="Capa de Doppelgänger de Curve">
+              <h3>Doppelgänger</h3>
+              <p>Curve</p>
+              <p class="info">Alternativo · 1992 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="rap">
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-sabotage-rap-e-compromisso.jpg" alt="Capa de Rap é Compromisso! de Sabotage">
+              <h3>Rap é Compromisso!</h3>
+              <p>Sabotage</p>
+              <p class="info">Rap · 2000 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-racionais-mc-s-sobrevivendo-no-inferno.jpg" alt="Capa de Sobrevivendo no Inferno de Racionais MC's">
+              <h3>Sobrevivendo no Inferno</h3>
+              <p>Racionais MC's</p>
+              <p class="info">Rap · 1997 · Brasil</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-eminem-the-marshall-mathers-lp.jpg" alt="Capa de The Marshall Mathers LP de Eminem">
+              <h3>The Marshall Mathers LP</h3>
+              <p>Eminem</p>
+              <p class="info">Rap · 2000 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-2pac-all-eyez-on-me.jpg" alt="Capa de All Eyez on Me de 2Pac">
+              <h3>All Eyez on Me</h3>
+              <p>2Pac</p>
+              <p class="info">Rap · 1996 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-the-notorious-b-i-g-ready-to-die.jpg" alt="Capa de Ready to Die de The Notorious B.I.G.">
+              <h3>Ready to Die</h3>
+              <p>The Notorious B.I.G.</p>
+              <p class="info">Rap · 1994 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <div class="capa-cd"></div>
+              <h3>2001</h3>
+              <p>Dr. Dre</p>
+              <p class="info">Rap · 1999 · Internacional</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-nas-illmatic.jpg" alt="Capa de Illmatic de Nas">
+              <h3>Illmatic</h3>
+              <p>Nas</p>
+              <p class="info">Rap · 1994 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-outkast-stankonia.jpg" alt="Capa de Stankonia de OutKast">
+              <h3>Stankonia</h3>
+              <p>OutKast</p>
+              <p class="info">Rap · 2000 · Internacional</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-cd" src="imagens/cd-marcelo-d2-a-procura-da-batida-perfeita.jpg" alt="Capa de À Procura da Batida Perfeita de Marcelo D2">
+              <h3>À Procura da Batida Perfeita</h3>
+              <p>Marcelo D2</p>
+              <p class="info">Rap · 2003 · Brasil</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <section class="janela">
+      <div class="janela-titulo">
+        <h2>Top 10</h2>
+        <div class="botoes"><span>_</span> <span>□</span> <span class="fechar">×</span></div>
+      </div>
+      <div class="janela-corpo">
+        <ol class="top10">
+          <li>Acústico MTV<span>Charlie Brown Jr.</span></li>
+          <li>Meteora<span>Linkin Park</span></li>
+          <li>Fallen<span>Evanescence</span></li>
+          <li>Zezé Di Camargo &amp; Luciano<span>Zezé Di Camargo &amp; Luciano</span></li>
+          <li>Inevitável<span>Bruno &amp; Marrone</span></li>
+          <li>Brincadeira Tem Hora<span>Leonardo</span></li>
+          <li>Tribalistas<span>Tribalistas</span></li>
+          <li>Maria Rita<span>Maria Rita</span></li>
+          <li>C'est La Vie<span>Rouge</span></li>
+          <li>Acústico MTV<span>Zeca Pagodinho</span></li>
+        </ol>
+      </div>
+    </section>
+  </aside>
+
+  <footer class="rodape">
+    <span class="selo88 s1">FEITO COM<br>NOTEPAD</span>
+    <span class="selo88 s2">POWERED BY<br>PIPOCA</span>
+    <span class="selo88 s3">IE 6<br>READY!</span>
+    <span class="selo88 s4">★ DVD<br>&amp; CD ★</span>
+    <p>© 2003 Planeta DVD · Última atualização: 03/12/2003 · Melhor visualizado em 1024x768 no Internet Explorer 6</p>
+  </footer>
+
+</div>
+</body>
+</html>

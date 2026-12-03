@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Filmes - Planeta DVD</title>
+  <link rel="icon" href="imagens/planeta.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="pagina sem-lateral">
+
+  <header class="topo">
+    <a href="index.html" class="logo">
+      <img src="imagens/planeta.svg" alt="">
+      <div>
+        <p class="logo-nome">PLANETA <span>DVD</span></p>
+        <p class="logo-slogan">Seu universo de filmes e música!</p>
+      </div>
+    </a>
+    <span class="estrela e1">✦</span>
+    <span class="estrela e2">✦</span>
+    <span class="estrela e3">✦</span>
+    <span class="estrela e4">✦</span>
+  </header>
+
+  <div class="letreiro">
+    <p>★ Devolva seu DVD até as 18h! ★ Filmes de catálogo por apenas R$ 2,50! ★ Ação, Comédia, Terror, Romance e Infantil: os sucessos de 2001 a 2003! ★</p>
+  </div>
+
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="filmes.html" class="ativo">Filmes</a>
+    <a href="musica.html">Música</a>
+    <a href="planos.html">Planos</a>
+    <a href="contato.html">Contato</a>
+
+    <form class="busca">
+      <label for="busca">Buscar:</label>
+      <input type="text" id="busca" placeholder="Procurar título">
+      <button type="submit">OK</button>
+    </form>
+
+    <div class="contador">
+      Visitas:
+      <p>008431</p>
+    </div>
+  </nav>
+
+  <main>
+    <section class="janela">
+      <div class="janela-titulo">
+        <h2>Catálogo de Filmes</h2>
+        <div class="botoes"><span>_</span> <span>□</span> <span class="fechar">×</span></div>
+      </div>
+      <div class="janela-corpo">
+        <div class="estante-abas">
+          <input type="radio" name="genero" id="aba-todos" checked>
+          <input type="radio" name="genero" id="aba-acao">
+          <input type="radio" name="genero" id="aba-comedia">
+          <input type="radio" name="genero" id="aba-terror">
+          <input type="radio" name="genero" id="aba-romance">
+          <input type="radio" name="genero" id="aba-infantil">
+
+          <div class="abas">
+            <label for="aba-todos">Todos</label>
+            <label for="aba-acao">Ação</label>
+            <label for="aba-comedia">Comédia</label>
+            <label for="aba-terror">Terror</label>
+            <label for="aba-romance">Romance</label>
+            <label for="aba-infantil">Infantil</label>
+          </div>
+
+          <p class="aviso-rolagem">▼ Role a prateleira para ver mais filmes ▼</p>
+
+          <div class="estante estante-todos" id="todos">
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-identidade-bourne.jpg" alt="Capa do DVD Identidade Bourne">
+              <h3>Identidade Bourne</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-triplo-x.jpg" alt="Capa do DVD Triplo X">
+              <h3>Triplo X</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-minority-report-a-nova-lei.jpg" alt="Capa do DVD Minority Report – A Nova Lei">
+              <h3>Minority Report – A Nova Lei</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-todo-poderoso.jpg" alt="Capa do DVD Todo Poderoso">
+              <h3>Todo Poderoso</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-casamento-grego.jpg" alt="Capa do DVD Casamento Grego">
+              <h3>Casamento Grego</h3>
+              <p class="info">Comédia · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-tratamento-de-choque.jpg" alt="Capa do DVD Tratamento de Choque">
+              <h3>Tratamento de Choque</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-chamado.jpg" alt="Capa do DVD O Chamado">
+              <h3>O Chamado</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-sinais.jpg" alt="Capa do DVD Sinais">
+              <h3>Sinais</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-exterminio.jpg" alt="Capa do DVD Extermínio">
+              <h3>Extermínio</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-doce-lar.jpg" alt="Capa do DVD Doce Lar">
+              <h3>Doce Lar</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-como-perder-um-homem-em-10-dias.jpg" alt="Capa do DVD Como Perder um Homem em 10 Dias">
+              <h3>Como Perder um Homem em 10 Dias</h3>
+              <p class="info">Romance · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-encontro-de-amor.jpg" alt="Capa do DVD Encontro de Amor">
+              <h3>Encontro de Amor</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-procurando-nemo.jpg" alt="Capa do DVD Procurando Nemo">
+              <h3>Procurando Nemo</h3>
+              <p class="info">Infantil · 2003</p>
+              <span class="status em-breve">Em breve</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-lilo-stitch.jpg" alt="Capa do DVD Lilo &amp; Stitch">
+              <h3>Lilo &amp; Stitch</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-era-do-gelo.jpg" alt="Capa do DVD A Era do Gelo">
+              <h3>A Era do Gelo</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-homem-aranha.jpg" alt="Capa do DVD Homem-Aranha">
+              <h3>Homem-Aranha</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-007-um-novo-dia-para-morrer.jpg" alt="Capa do DVD 007 – Um Novo Dia para Morrer">
+              <h3>007 – Um Novo Dia para Morrer</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-transportador.jpg" alt="Capa do DVD O Transportador">
+              <h3>O Transportador</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-velozes-e-furiosos-2.jpg" alt="Capa do DVD Velozes e Furiosos 2">
+              <h3>Velozes e Furiosos 2</h3>
+              <p class="info">Ação · 2003</p>
+              <span class="status em-breve">Em breve</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-matrix-reloaded.jpg" alt="Capa do DVD Matrix Reloaded">
+              <h3>Matrix Reloaded</h3>
+              <p class="info">Ação · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-senhor-dos-aneis-as-duas-torres.jpg" alt="Capa do DVD O Senhor dos Anéis: As Duas Torres">
+              <h3>O Senhor dos Anéis: As Duas Torres</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-uma-saida-de-mestre.jpg" alt="Capa do DVD Uma Saída de Mestre">
+              <h3>Uma Saída de Mestre</h3>
+              <p class="info">Ação · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-casa-caiu.jpg" alt="Capa do DVD A Casa Caiu">
+              <h3>A Casa Caiu</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-creche-do-papai.jpg" alt="Capa do DVD A Creche do Papai">
+              <h3>A Creche do Papai</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-legalmente-loira-2.jpg" alt="Capa do DVD Legalmente Loira 2">
+              <h3>Legalmente Loira 2</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-mafia-no-diva.jpg" alt="Capa do DVD Máfia no Divã">
+              <h3>Máfia no Divã</h3>
+              <p class="info">Comédia · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-garota-veneno.jpg" alt="Capa do DVD Garota Veneno">
+              <h3>Garota Veneno</h3>
+              <p class="info">Comédia · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-american-pie-o-casamento.jpg" alt="Capa do DVD American Pie: O Casamento">
+              <h3>American Pie: O Casamento</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-debi-loide-2.jpg" alt="Capa do DVD Debi &amp; Loide 2">
+              <h3>Debi &amp; Loide 2</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-navio-fantasma.jpg" alt="Capa do DVD Navio Fantasma">
+              <h3>Navio Fantasma</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-resident-evil-o-hospede-maldito.jpg" alt="Capa do DVD Resident Evil: O Hóspede Maldito">
+              <h3>Resident Evil: O Hóspede Maldito</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-apanhador-de-sonhos.jpg" alt="Capa do DVD O Apanhador de Sonhos">
+              <h3>O Apanhador de Sonhos</h3>
+              <p class="info">Terror · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-premonicao-2.jpg" alt="Capa do DVD Premonição 2">
+              <h3>Premonição 2</h3>
+              <p class="info">Terror · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-medo-com-br.jpg" alt="Capa do DVD Medo.com.br">
+              <h3>Medo.com.br</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-casa-dos-1000-corpos.jpg" alt="Capa do DVD A Casa dos 1000 Corpos">
+              <h3>A Casa dos 1000 Corpos</h3>
+              <p class="info">Terror · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-morte-pede-carona.jpg" alt="Capa do DVD A Morte Pede Carona">
+              <h3>A Morte Pede Carona</h3>
+              <p class="info">Terror · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-amor-a-segunda-vista.jpg" alt="Capa do DVD Amor à Segunda Vista">
+              <h3>Amor à Segunda Vista</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-um-amor-para-recordar.jpg" alt="Capa do DVD Um Amor para Recordar">
+              <h3>Um Amor para Recordar</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-escrito-nas-estrelas.jpg" alt="Capa do DVD Escrito nas Estrelas">
+              <h3>Escrito nas Estrelas</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-casamento-dos-meus-sonhos.jpg" alt="Capa do DVD O Casamento dos Meus Sonhos">
+              <h3>O Casamento dos Meus Sonhos</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-kate-leopold.jpg" alt="Capa do DVD Kate &amp; Leopold">
+              <h3>Kate &amp; Leopold</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-diario-de-bridget-jones.jpg" alt="Capa do DVD O Diário de Bridget Jones">
+              <h3>O Diário de Bridget Jones</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-simplesmente-amor.jpg" alt="Capa do DVD Simplesmente Amor">
+              <h3>Simplesmente Amor</h3>
+              <p class="info">Romance · 2003</p>
+              <span class="status em-breve">Em breve</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-monstros-s-a.jpg" alt="Capa do DVD Monstros S.A.">
+              <h3>Monstros S.A.</h3>
+              <p class="info">Infantil · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-harry-potter-e-a-camara-secreta.jpg" alt="Capa do DVD Harry Potter e a Câmara Secreta">
+              <h3>Harry Potter e a Câmara Secreta</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-stuart-little-2.jpg" alt="Capa do DVD Stuart Little 2">
+              <h3>Stuart Little 2</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-planeta-do-tesouro.jpg" alt="Capa do DVD Planeta do Tesouro">
+              <h3>Planeta do Tesouro</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-pequenos-espioes-2.jpg" alt="Capa do DVD Pequenos Espiões 2">
+              <h3>Pequenos Espiões 2</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-spirit-o-corcel-indomavel.jpg" alt="Capa do DVD Spirit: O Corcel Indomável">
+              <h3>Spirit: O Corcel Indomável</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-mogli-2-o-grande-rei-macaco.jpg" alt="Capa do DVD Mogli 2: O Grande Rei Macaco">
+              <h3>Mogli 2: O Grande Rei Macaco</h3>
+              <p class="info">Infantil · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="acao">
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-identidade-bourne.jpg" alt="Capa do DVD Identidade Bourne">
+              <h3>Identidade Bourne</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-triplo-x.jpg" alt="Capa do DVD Triplo X">
+              <h3>Triplo X</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-minority-report-a-nova-lei.jpg" alt="Capa do DVD Minority Report – A Nova Lei">
+              <h3>Minority Report – A Nova Lei</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-homem-aranha.jpg" alt="Capa do DVD Homem-Aranha">
+              <h3>Homem-Aranha</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-007-um-novo-dia-para-morrer.jpg" alt="Capa do DVD 007 – Um Novo Dia para Morrer">
+              <h3>007 – Um Novo Dia para Morrer</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-transportador.jpg" alt="Capa do DVD O Transportador">
+              <h3>O Transportador</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-velozes-e-furiosos-2.jpg" alt="Capa do DVD Velozes e Furiosos 2">
+              <h3>Velozes e Furiosos 2</h3>
+              <p class="info">Ação · 2003</p>
+              <span class="status em-breve">Em breve</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-matrix-reloaded.jpg" alt="Capa do DVD Matrix Reloaded">
+              <h3>Matrix Reloaded</h3>
+              <p class="info">Ação · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-senhor-dos-aneis-as-duas-torres.jpg" alt="Capa do DVD O Senhor dos Anéis: As Duas Torres">
+              <h3>O Senhor dos Anéis: As Duas Torres</h3>
+              <p class="info">Ação · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-uma-saida-de-mestre.jpg" alt="Capa do DVD Uma Saída de Mestre">
+              <h3>Uma Saída de Mestre</h3>
+              <p class="info">Ação · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+          </div>
+          <div class="estante" id="comedia">
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-todo-poderoso.jpg" alt="Capa do DVD Todo Poderoso">
+              <h3>Todo Poderoso</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-casamento-grego.jpg" alt="Capa do DVD Casamento Grego">
+              <h3>Casamento Grego</h3>
+              <p class="info">Comédia · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-tratamento-de-choque.jpg" alt="Capa do DVD Tratamento de Choque">
+              <h3>Tratamento de Choque</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-casa-caiu.jpg" alt="Capa do DVD A Casa Caiu">
+              <h3>A Casa Caiu</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-creche-do-papai.jpg" alt="Capa do DVD A Creche do Papai">
+              <h3>A Creche do Papai</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-legalmente-loira-2.jpg" alt="Capa do DVD Legalmente Loira 2">
+              <h3>Legalmente Loira 2</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-mafia-no-diva.jpg" alt="Capa do DVD Máfia no Divã">
+              <h3>Máfia no Divã</h3>
+              <p class="info">Comédia · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-garota-veneno.jpg" alt="Capa do DVD Garota Veneno">
+              <h3>Garota Veneno</h3>
+              <p class="info">Comédia · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-american-pie-o-casamento.jpg" alt="Capa do DVD American Pie: O Casamento">
+              <h3>American Pie: O Casamento</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-debi-loide-2.jpg" alt="Capa do DVD Debi &amp; Loide 2">
+              <h3>Debi &amp; Loide 2</h3>
+              <p class="info">Comédia · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="terror">
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-chamado.jpg" alt="Capa do DVD O Chamado">
+              <h3>O Chamado</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-sinais.jpg" alt="Capa do DVD Sinais">
+              <h3>Sinais</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-exterminio.jpg" alt="Capa do DVD Extermínio">
+              <h3>Extermínio</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-navio-fantasma.jpg" alt="Capa do DVD Navio Fantasma">
+              <h3>Navio Fantasma</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-resident-evil-o-hospede-maldito.jpg" alt="Capa do DVD Resident Evil: O Hóspede Maldito">
+              <h3>Resident Evil: O Hóspede Maldito</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-apanhador-de-sonhos.jpg" alt="Capa do DVD O Apanhador de Sonhos">
+              <h3>O Apanhador de Sonhos</h3>
+              <p class="info">Terror · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-premonicao-2.jpg" alt="Capa do DVD Premonição 2">
+              <h3>Premonição 2</h3>
+              <p class="info">Terror · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-medo-com-br.jpg" alt="Capa do DVD Medo.com.br">
+              <h3>Medo.com.br</h3>
+              <p class="info">Terror · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-casa-dos-1000-corpos.jpg" alt="Capa do DVD A Casa dos 1000 Corpos">
+              <h3>A Casa dos 1000 Corpos</h3>
+              <p class="info">Terror · 2003</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-morte-pede-carona.jpg" alt="Capa do DVD A Morte Pede Carona">
+              <h3>A Morte Pede Carona</h3>
+              <p class="info">Terror · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+          <div class="estante" id="romance">
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-doce-lar.jpg" alt="Capa do DVD Doce Lar">
+              <h3>Doce Lar</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-como-perder-um-homem-em-10-dias.jpg" alt="Capa do DVD Como Perder um Homem em 10 Dias">
+              <h3>Como Perder um Homem em 10 Dias</h3>
+              <p class="info">Romance · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-encontro-de-amor.jpg" alt="Capa do DVD Encontro de Amor">
+              <h3>Encontro de Amor</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-amor-a-segunda-vista.jpg" alt="Capa do DVD Amor à Segunda Vista">
+              <h3>Amor à Segunda Vista</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-um-amor-para-recordar.jpg" alt="Capa do DVD Um Amor para Recordar">
+              <h3>Um Amor para Recordar</h3>
+              <p class="info">Romance · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-escrito-nas-estrelas.jpg" alt="Capa do DVD Escrito nas Estrelas">
+              <h3>Escrito nas Estrelas</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-casamento-dos-meus-sonhos.jpg" alt="Capa do DVD O Casamento dos Meus Sonhos">
+              <h3>O Casamento dos Meus Sonhos</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-kate-leopold.jpg" alt="Capa do DVD Kate &amp; Leopold">
+              <h3>Kate &amp; Leopold</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-o-diario-de-bridget-jones.jpg" alt="Capa do DVD O Diário de Bridget Jones">
+              <h3>O Diário de Bridget Jones</h3>
+              <p class="info">Romance · 2001</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-simplesmente-amor.jpg" alt="Capa do DVD Simplesmente Amor">
+              <h3>Simplesmente Amor</h3>
+              <p class="info">Romance · 2003</p>
+              <span class="status em-breve">Em breve</span>
+            </div>
+          </div>
+          <div class="estante" id="infantil">
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-procurando-nemo.jpg" alt="Capa do DVD Procurando Nemo">
+              <h3>Procurando Nemo</h3>
+              <p class="info">Infantil · 2003</p>
+              <span class="status em-breve">Em breve</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-lilo-stitch.jpg" alt="Capa do DVD Lilo &amp; Stitch">
+              <h3>Lilo &amp; Stitch</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-a-era-do-gelo.jpg" alt="Capa do DVD A Era do Gelo">
+              <h3>A Era do Gelo</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-monstros-s-a.jpg" alt="Capa do DVD Monstros S.A.">
+              <h3>Monstros S.A.</h3>
+              <p class="info">Infantil · 2001</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-harry-potter-e-a-camara-secreta.jpg" alt="Capa do DVD Harry Potter e a Câmara Secreta">
+              <h3>Harry Potter e a Câmara Secreta</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-stuart-little-2.jpg" alt="Capa do DVD Stuart Little 2">
+              <h3>Stuart Little 2</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-planeta-do-tesouro.jpg" alt="Capa do DVD Planeta do Tesouro">
+              <h3>Planeta do Tesouro</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-pequenos-espioes-2.jpg" alt="Capa do DVD Pequenos Espiões 2">
+              <h3>Pequenos Espiões 2</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-spirit-o-corcel-indomavel.jpg" alt="Capa do DVD Spirit: O Corcel Indomável">
+              <h3>Spirit: O Corcel Indomável</h3>
+              <p class="info">Infantil · 2002</p>
+              <span class="status indisponivel">Indisponível</span>
+            </div>
+            <div class="item">
+              <img class="capa-dvd" src="imagens/filme-mogli-2-o-grande-rei-macaco.jpg" alt="Capa do DVD Mogli 2: O Grande Rei Macaco">
+              <h3>Mogli 2: O Grande Rei Macaco</h3>
+              <p class="info">Infantil · 2003</p>
+              <span class="status disponivel">Disponível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <span class="selo88 s1">FEITO COM<br>NOTEPAD</span>
+    <span class="selo88 s2">POWERED BY<br>PIPOCA</span>
+    <span class="selo88 s3">IE 6<br>READY!</span>
+    <span class="selo88 s4">★ DVD<br>&amp; CD ★</span>
+    <p>© 2003 Planeta DVD · Última atualização: 03/12/2003 · Melhor visualizado em 1024x768 no Internet Explorer 6</p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato - Planeta DVD</title>
+  <link rel="icon" href="imagens/planeta.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="pagina">
+
+  <header class="topo">
+    <a href="index.html" class="logo">
+      <img src="imagens/planeta.svg" alt="">
+      <div>
+        <p class="logo-nome">PLANETA <span>DVD</span></p>
+        <p class="logo-slogan">Seu universo de filmes e música!</p>
+      </div>
+    </a>
+    <span class="estrela e1">✦</span>
+    <span class="estrela e2">✦</span>
+    <span class="estrela e3">✦</span>
+    <span class="estrela e4">✦</span>
+  </header>
+
+  <div class="letreiro">
+    <p>★ Fale com a gente ★ Seja sócio e ganhe 1 locação grátis! ★ Assine nosso mural de recados! ★</p>
+  </div>
+
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="filmes.html">Filmes</a>
+    <a href="musica.html">Música</a>
+    <a href="planos.html">Planos</a>
+    <a href="contato.html" class="ativo">Contato</a>
+
+    <form class="busca">
+      <label for="busca">Buscar:</label>
+      <input type="text" id="busca" placeholder="Procurar título">
+      <button type="submit">OK</button>
+    </form>
+
+    <div class="contador">
+      Visitas:
+      <p>008431</p>
+    </div>
+  </nav>
+
+  <main>
+    <section class="janela">
+      <div class="janela-titulo">
+        <h2>Seja Sócio</h2>
+        <div class="botoes"><span>_</span> <span>□</span> <span class="fechar">×</span></div>
+      </div>
+      <div class="janela-corpo">
+        <form class="formulario">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome">
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email">
+
+          <label for="telefone">Telefone:</label>
+          <input type="tel" id="telefone">
+
+          <fieldset class="linha-toda">
+            <legend>Gêneros favoritos</legend>
+            <label><input type="checkbox"> Ação</label>
+            <label><input type="checkbox"> Comédia</label>
+            <label><input type="checkbox"> Terror</label>
+            <label><input type="checkbox"> Romance</label>
+          </fieldset>
+
+          <label for="mensagem" class="linha-toda">Deixe um recado:</label>
+          <textarea id="mensagem" rows="3" class="linha-toda"></textarea>
+
+          <button type="submit" class="botao linha-toda">Quero minha carteirinha!</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="janela">
+      <div class="janela-titulo">
+        <h2>Onde estamos</h2>
+        <div class="botoes"><span class="fechar">×</span></div>
+      </div>
+      <div class="janela-corpo">
+        <div class="grade-meio endereco">
+          <div>
+            <p><b>Endereço:</b> Rua das Estrelas, 1999 · Centro</p>
+            <p><b>Telefone:</b> (00) 0000-0000</p>
+            <p><b>Horário:</b> seg a sáb, 9h às 22h<br>dom, 14h às 20h</p>
+          </div>
+          <img class="foto-fachada" src="imagens/fachada.jpg" alt="Fachada da Planeta DVD à noite">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <section class="janela">
+      <div class="janela-titulo">
+        <h2>Mural de Recados</h2>
+        <div class="botoes"><span class="fechar">×</span></div>
+      </div>
+      <div class="janela-corpo">
+        <div class="recado">
+          <b>Juninho_DVD</b> <small>03/12/2003 às 14:32</small>
+          <p>Melhor locadora do bairro!!! Sempre tem o lançamento que eu quero :D</p>
+        </div>
+        <div class="recado">
+          <b>Carol★</b> <small>01/12/2003 às 19:05</small>
+          <p>Amei a carteirinha nova, muito fashion!</p>
+        </div>
+        <div class="recado">
+          <b>MarcosRock</b> <small>27/11/2003 às 22:47</small>
+          <p>Tragam mais CDs de rock por favor \m/</p>
+        </div>
+        <div class="recado">
+          <b>Bia_SP</b> <small>18/11/2003 às 10:16</small>
+          <p>O balconista indicou um filme ótimo, voltarei!</p>
+        </div>
+      </div>
+    </section>
+  </aside>
+
+  <footer class="rodape">
+    <span class="selo88 s1">FEITO COM<br>NOTEPAD</span>
+    <span class="selo88 s2">POWERED BY<br>PIPOCA</span>
+    <span class="selo88 s3">IE 6<br>READY!</span>
+    <span class="selo88 s4">★ DVD<br>&amp; CD ★</span>
+    <p>© 2003 Planeta DVD · Última atualização: 03/12/2003 · Melhor visualizado em 1024x768 no Internet Explorer 6</p>
+  </footer>
+
+</div>
+</body>
+</html>
